@@ -1,8 +1,8 @@
 {
-  "startedAt": "2026-12-05T15:55:51.817Z",
-  "finishedAt": "2026-12-05T16:18:42.533Z",
+  "startedAt": "2026-12-06T00:30:13.722Z",
+  "finishedAt": "2026-12-06T00:56:14.747Z",
   "previousRecords": 134451,
-  "runRecords": 7168,
+  "runRecords": 7237,
   "sources": [
     {
       "source": "official_gazette",
@@ -59,10 +59,9 @@
     },
     {
       "source": "congress",
-      "count": 1,
+      "count": 70,
       "warnings": [
-        "Congress listing pages returned HTTP 403. Falling back to direct PDF probing on docs.congress.hrep.online.",
-        "No Congress PDF records discovered in this run. Increase probes or verify current congress range configuration."
+        "Congress listing pages returned HTTP 403. Falling back to direct PDF probing on docs.congress.hrep.online."
       ]
     },
     {
@@ -74,7 +73,7 @@
       ]
     }
   ],
-  "totalRecords": 134451,
+  "totalRecords": 134521,
   "shardManifest": {
     "path": "data/laws.scraped/manifest.json",
     "shardCount": 104
