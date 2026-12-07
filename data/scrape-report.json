@@ -1,8 +1,8 @@
 {
-  "startedAt": "2026-12-06T15:59:09.951Z",
-  "finishedAt": "2026-12-06T16:25:22.709Z",
-  "previousRecords": 134521,
-  "runRecords": 7237,
+  "startedAt": "2026-12-07T00:35:26.679Z",
+  "finishedAt": "2026-12-07T01:07:34.320Z",
+  "previousRecords": 134591,
+  "runRecords": 7189,
   "sources": [
     {
       "source": "official_gazette",
@@ -59,7 +59,7 @@
     },
     {
       "source": "congress",
-      "count": 70,
+      "count": 22,
       "warnings": [
         "Congress listing pages returned HTTP 403. Falling back to direct PDF probing on docs.congress.hrep.online."
       ]
@@ -73,7 +73,7 @@
       ]
     }
   ],
-  "totalRecords": 134591,
+  "totalRecords": 134613,
   "shardManifest": {
     "path": "data/laws.scraped/manifest.json",
     "shardCount": 104
