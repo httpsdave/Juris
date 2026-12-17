@@ -3,211 +3,211 @@
   "openCongressOffset": 31200,
   "congressCursor": {
     "hb:20": {
-      "nextNumber": 17176,
+      "nextNumber": 17196,
       "consecutiveMisses": 20
     },
     "hb:19": {
-      "nextNumber": 18718,
+      "nextNumber": 18738,
       "consecutiveMisses": 20
     },
     "hb:18": {
-      "nextNumber": 18337,
+      "nextNumber": 18357,
       "consecutiveMisses": 20
     },
     "hb:17": {
-      "nextNumber": 16992,
+      "nextNumber": 17012,
       "consecutiveMisses": 20
     },
     "hb:16": {
-      "nextNumber": 15108,
+      "nextNumber": 15128,
       "consecutiveMisses": 20
     },
     "hb:15": {
-      "nextNumber": 15727,
+      "nextNumber": 15747,
       "consecutiveMisses": 20
     },
     "hb:14": {
-      "nextNumber": 10281,
+      "nextNumber": 10301,
       "consecutiveMisses": 20
     },
     "hr:14": {
-      "nextNumber": 10281,
+      "nextNumber": 10301,
       "consecutiveMisses": 20
     },
     "ra:14": {
-      "nextNumber": 10747,
+      "nextNumber": 10767,
       "consecutiveMisses": 20
     },
     "cr:14": {
-      "nextNumber": 10101,
-      "consecutiveMisses": 20
-    },
-    "hb:13": {
-      "nextNumber": 12789,
-      "consecutiveMisses": 20
-    },
-    "hb:12": {
-      "nextNumber": 10281,
-      "consecutiveMisses": 20
-    },
-    "hr:12": {
-      "nextNumber": 10281,
-      "consecutiveMisses": 20
-    },
-    "ra:12": {
-      "nextNumber": 10413,
-      "consecutiveMisses": 20
-    },
-    "cr:12": {
-      "nextNumber": 10241,
-      "consecutiveMisses": 20
-    },
-    "hb:11": {
-      "nextNumber": 10281,
-      "consecutiveMisses": 20
-    },
-    "hr:11": {
-      "nextNumber": 10281,
-      "consecutiveMisses": 20
-    },
-    "ra:11": {
-      "nextNumber": 10580,
-      "consecutiveMisses": 20
-    },
-    "cr:11": {
-      "nextNumber": 10181,
-      "consecutiveMisses": 20
-    },
-    "hb:10": {
-      "nextNumber": 10281,
-      "consecutiveMisses": 20
-    },
-    "hr:10": {
-      "nextNumber": 10281,
-      "consecutiveMisses": 20
-    },
-    "ra:10": {
-      "nextNumber": 10685,
-      "consecutiveMisses": 20
-    },
-    "cr:10": {
       "nextNumber": 10121,
       "consecutiveMisses": 20
     },
+    "hb:13": {
+      "nextNumber": 12809,
+      "consecutiveMisses": 20
+    },
+    "hb:12": {
+      "nextNumber": 10301,
+      "consecutiveMisses": 20
+    },
+    "hr:12": {
+      "nextNumber": 10301,
+      "consecutiveMisses": 20
+    },
+    "ra:12": {
+      "nextNumber": 10433,
+      "consecutiveMisses": 20
+    },
+    "cr:12": {
+      "nextNumber": 10261,
+      "consecutiveMisses": 20
+    },
+    "hb:11": {
+      "nextNumber": 10301,
+      "consecutiveMisses": 20
+    },
+    "hr:11": {
+      "nextNumber": 10301,
+      "consecutiveMisses": 20
+    },
+    "ra:11": {
+      "nextNumber": 10600,
+      "consecutiveMisses": 20
+    },
+    "cr:11": {
+      "nextNumber": 10201,
+      "consecutiveMisses": 20
+    },
+    "hb:10": {
+      "nextNumber": 10301,
+      "consecutiveMisses": 20
+    },
+    "hr:10": {
+      "nextNumber": 10301,
+      "consecutiveMisses": 20
+    },
+    "ra:10": {
+      "nextNumber": 10705,
+      "consecutiveMisses": 20
+    },
+    "cr:10": {
+      "nextNumber": 10141,
+      "consecutiveMisses": 20
+    },
     "hb:9": {
-      "nextNumber": 10281,
+      "nextNumber": 10301,
       "consecutiveMisses": 20
     },
     "hr:9": {
-      "nextNumber": 10281,
+      "nextNumber": 10301,
       "consecutiveMisses": 20
     },
     "ra:9": {
-      "nextNumber": 10281,
+      "nextNumber": 10301,
       "consecutiveMisses": 20
     },
     "cr:9": {
-      "nextNumber": 10281,
+      "nextNumber": 10301,
       "consecutiveMisses": 20
     },
     "hb:8": {
-      "nextNumber": 10281,
+      "nextNumber": 10301,
       "consecutiveMisses": 20
     },
     "hr:8": {
-      "nextNumber": 10281,
+      "nextNumber": 10301,
       "consecutiveMisses": 20
     },
     "ra:8": {
-      "nextNumber": 10281,
+      "nextNumber": 10301,
       "consecutiveMisses": 20
     },
     "cr:8": {
-      "nextNumber": 10281,
+      "nextNumber": 10301,
       "consecutiveMisses": 20
     },
     "hr:13": {
-      "nextNumber": 9617,
+      "nextNumber": 9637,
       "consecutiveMisses": 20
     },
     "ra:13": {
-      "nextNumber": 9697,
+      "nextNumber": 9717,
       "consecutiveMisses": 20
     },
     "cr:13": {
-      "nextNumber": 9561,
+      "nextNumber": 9581,
       "consecutiveMisses": 20
     },
     "hr:18": {
-      "nextNumber": 9452,
+      "nextNumber": 9472,
       "consecutiveMisses": 20
     },
     "hr:15": {
-      "nextNumber": 9177,
+      "nextNumber": 9197,
       "consecutiveMisses": 20
     },
     "ra:15": {
-      "nextNumber": 9181,
+      "nextNumber": 9201,
       "consecutiveMisses": 20
     },
     "cr:15": {
-      "nextNumber": 9181,
+      "nextNumber": 9201,
       "consecutiveMisses": 20
     },
     "hr:20": {
-      "nextNumber": 8374,
+      "nextNumber": 8394,
       "consecutiveMisses": 20
     },
     "ra:20": {
-      "nextNumber": 7341,
+      "nextNumber": 7361,
       "consecutiveMisses": 20
     },
     "cr:20": {
-      "nextNumber": 7586,
+      "nextNumber": 7606,
       "consecutiveMisses": 20
     },
     "hr:19": {
-      "nextNumber": 9027,
+      "nextNumber": 9047,
       "consecutiveMisses": 20
     },
     "ra:19": {
-      "nextNumber": 6741,
+      "nextNumber": 6761,
       "consecutiveMisses": 20
     },
     "cr:19": {
-      "nextNumber": 7759,
+      "nextNumber": 7779,
       "consecutiveMisses": 20
     },
     "ra:18": {
-      "nextNumber": 6901,
+      "nextNumber": 6921,
       "consecutiveMisses": 20
     },
     "cr:18": {
-      "nextNumber": 7894,
+      "nextNumber": 7914,
       "consecutiveMisses": 20
     },
     "hr:17": {
-      "nextNumber": 9781,
+      "nextNumber": 9801,
       "consecutiveMisses": 20
     },
     "ra:17": {
-      "nextNumber": 7267,
+      "nextNumber": 7287,
       "consecutiveMisses": 20
     },
     "cr:17": {
-      "nextNumber": 8165,
+      "nextNumber": 8185,
       "consecutiveMisses": 20
     },
     "hr:16": {
-      "nextNumber": 10083,
+      "nextNumber": 10103,
       "consecutiveMisses": 20
     },
     "ra:16": {
-      "nextNumber": 8201,
+      "nextNumber": 8221,
       "consecutiveMisses": 20
     },
     "cr:16": {
-      "nextNumber": 8928,
+      "nextNumber": 8948,
       "consecutiveMisses": 20
     }
   },
@@ -231,5 +231,5 @@
       "nextPage": 1
     }
   },
-  "updatedAt": "2026-12-16T17:50:35.042Z"
+  "updatedAt": "2026-12-17T00:50:25.537Z"
 }
