@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-17T00:33:58.980Z",
-  "finishedAt": "2026-12-17T00:50:30.427Z",
+  "startedAt": "2026-12-17T13:44:29.031Z",
+  "finishedAt": "2026-12-17T14:06:15.188Z",
   "previousRecords": 134613,
   "runRecords": 7168,
   "sources": [
@@ -29,8 +29,7 @@
       "source": "judiciary_elibrary",
       "count": 0,
       "warnings": [
-        "Judiciary fetch endpoint returned status 403.",
-        "Request failed: 403 Forbidden for https://elibrary.judiciary.gov.ph/republic_acts"
+        "fetch failed"
       ]
     },
     {
