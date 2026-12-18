@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-17T22:25:46.198Z",
-  "finishedAt": "2026-12-17T22:52:42.102Z",
+  "startedAt": "2026-12-18T13:17:06.744Z",
+  "finishedAt": "2026-12-18T13:35:20.512Z",
   "previousRecords": 134613,
   "runRecords": 7168,
   "sources": [
@@ -73,7 +73,7 @@
       ]
     }
   ],
-  "totalRecords": 134613,
+  "totalRecords": 134652,
   "shardManifest": {
     "path": "data/laws.scraped/manifest.json",
     "shardCount": 104

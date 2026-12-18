@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T22:52:42.093Z",
-  "totalRecords": 134613,
+  "generatedAt": "2026-12-18T13:35:20.511Z",
+  "totalRecords": 134652,
   "shards": [
     {
       "year": "1757",
@@ -516,12 +516,12 @@
     {
       "year": "2026",
       "file": "laws-2026.json.gz",
-      "count": 188
+      "count": 225
     },
     {
       "year": "unknown",
       "file": "laws-unknown.json.gz",
-      "count": 71344
+      "count": 71346
     }
   ]
 }
