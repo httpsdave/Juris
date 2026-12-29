@@ -1,7 +1,7 @@
 {
-  "startedAt": "2026-12-29T02:05:28.500Z",
-  "finishedAt": "2026-12-29T02:22:13.687Z",
-  "previousRecords": 134652,
+  "startedAt": "2026-12-29T15:27:45.257Z",
+  "finishedAt": "2026-12-29T15:41:40.606Z",
+  "previousRecords": 134653,
   "runRecords": 7168,
   "sources": [
     {
@@ -61,7 +61,7 @@
       "count": 1,
       "warnings": [
         "Congress listing pages returned HTTP 403. Falling back to direct PDF probing on docs.congress.hrep.online.",
-        "Congress PDF links were discovered but yielded no extractable text in sampled records."
+        "No Congress PDF records discovered in this run. Increase probes or verify current congress range configuration."
       ]
     },
     {
